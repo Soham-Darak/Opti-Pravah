@@ -1,0 +1,7 @@
+station,avg_daily_trains,congestion_level
+NGP,180,0.6
+BSL,220,0.75
+MMR,250,0.8
+KYN,350,0.95
+CSMT,400,1.0
+PUNE,300,0.85

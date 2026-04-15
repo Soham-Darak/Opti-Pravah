@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPTI_PRAVAH Control Center</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS & JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="top-nav">
+        <div class="brand">
+            <h1>OPTI-PRAVAH</h1>
+            <p>Maharashtra Rail Intelligence • Smart Delay Reduction Platform</p>
+        </div>
+        <div class="scenario-panel">
+            <span class="label">SCENARIO:</span>
+            <button class="active">NORMAL DAY</button>
+            <button>MONSOON STORM</button>
+            <button>RUSH HOUR</button>
+            <button>MAINTENANCE</button>
+            <button class="reset"><span style="color:#ff4d4f">⟳</span> RESET</button>
+        </div>
+        <div class="live-status">
+            <span class="live-dot"></span> LIVE • <span id="event-count">0</span> events
+            <span id="clock" class="clock">00:00:00</span>
+        </div>
+    </div>
+
+    <div class="main-layout">
+        <!-- Main Map Area -->
+        <div class="center-panel">
+            <div class="filter-bar">
+                <input type="text" id="search-bar" placeholder="Search train number, name or station...">
+                <div class="tabs">
+                    <button class="active">ALL</button>
+                    <button>DELAYED</button>
+                    <button>CRITICAL</button>
+                    <button>REROUTED</button>
+                </div>
+            </div>
+            
+            <div id="map-container">
+                <div id="map"></div>
+                <!-- Legend -->
+                <div class="legend">
+                    <div class="legend-item"><span class="color-box" style="background: #2e6005;"></span> On Time</div>
+                    <div class="legend-item"><span class="color-box" style="background: #8b6b0a;"></span> Delayed</div>
+                    <div class="legend-item"><span class="color-box" style="background: #8e1f1f;"></span> Critical</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side Panel -->
+        <div class="right-panel">
+            <!-- Stats overview -->
+            <div class="stats-overview">
+                <div class="stat"><span class="label">On Time:</span> <span id="count-ontime" style="color: #2e6005;">0</span></div>
+                <div class="stat"><span class="label">Delayed:</span> <span id="count-delayed" style="color: #8b6b0a;">0</span></div>
+                <div class="stat"><span class="label">Critical:</span> <span id="count-critical" style="color: #8e1f1f;">0</span></div>
+            </div>
+
+            <!-- Tab Headers -->
+            <div class="panel-tabs">
+                <button class="active">TRAINS</button>
+                <button>REROUTE</button>
+                <button>IMPACT</button>
+            </div>
+
+            <!-- Train List -->
+            <div class="train-list" id="train-list">
+                <!-- Javascript will populate this -->
+            </div>
+
+            <!-- Train Detail Box (Bottom Right) -->
+            <div class="train-detail" id="train-detail" style="display: none;">
+                <h2 id="detail-id">--</h2>
+                <h3 id="detail-name">--</h3>
+                <div class="detail-grid">
+                    <div class="metric-box">
+                        <span class="metric-label">CONGESTION</span>
+                        <span class="metric-value" id="detail-congestion">--%</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-label">WEATHER</span>
+                        <span class="metric-value" id="detail-weather">--</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-label">PASSENGERS</span>
+                        <span class="metric-value" id="detail-passengers">--</span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-label">STEPS</span>
+                        <span class="metric-value" id="detail-steps">--</span>
+                    </div>
+                </div>
+                <div class="delay-highlight">
+                    <span class="delay-num" id="detail-delay">--</span> <span class="delay-text">min delay</span>
+                </div>
+                <!-- Add Reroute Action -->
+                <button id="action-reroute" class="btn-reroute" style="display: none;">EXECUTE AUTO-REROUTE</button>
+                <div id="route-output-msg" class="route-msg"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

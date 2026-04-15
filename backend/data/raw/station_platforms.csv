@@ -1,0 +1,54 @@
+station_id,station_name,platform_number,platform_type,platform_length_m,allowed_train_types,primary_direction,notes
+NGP,Nagpur,1,main_through,600,express|passenger|freight,NGP→WR,Main line platform towards Wardha
+NGP,Nagpur,2,main_through,600,express|passenger|freight,WR→NGP,Reverse direction / terminating
+NGP,Nagpur,3,loop,450,passenger|freight,NGP→WR,Loop platform for overtakes/crossing
+NGP,Nagpur,4,loop,450,passenger|freight,WR→NGP,Loop platform reverse
+NGP,Nagpur,5,bay,300,passenger,origin_only,Bay platform for originating trains only
+WR,Wardha,1,main_through,500,express|passenger,NGP→BD,Main through platform
+WR,Wardha,2,main_through,500,express|passenger,BD→NGP,Reverse direction
+WR,Wardha,3,loop,400,passenger|freight,NGP→BD,Loop for crossing/overtake
+BD,Badnera,1,main_through,550,express|passenger|freight,WR→AK,Main line platform
+BD,Badnera,2,main_through,550,express|passenger|freight,AK→WR,Reverse direction
+BD,Badnera,3,loop,420,passenger|freight,WR→AK,Loop platform for freight holding
+AK,Akola,1,main_through,560,express|passenger|freight,BD→BSL,Main line platform
+AK,Akola,2,main_through,560,express|passenger|freight,BSL→BD,Reverse direction
+AK,Akola,3,loop,450,passenger|freight,BD→BSL,Loop for overtake
+AK,Akola,4,bay,280,passenger,origin_only,Bay for originating locals
+BSL,Bhusawal,1,main_through,620,express|passenger|freight,AK→MMR,Main through platform – junction yard
+BSL,Bhusawal,2,main_through,620,express|passenger|freight,MMR→AK,Reverse direction
+BSL,Bhusawal,3,loop,500,passenger|freight,AK→MMR,Loop platform
+BSL,Bhusawal,4,loop,500,passenger|freight,MMR→AK,Reverse loop
+BSL,Bhusawal,5,bay,320,freight,yard_holding,Freight yard bay
+BSL,Bhusawal,6,bay,320,freight,yard_holding,Freight yard bay 2
+MMR,Manmad,1,main_through,580,express|passenger,BSL→NK,Main through platform Mumbai corridor
+MMR,Manmad,2,main_through,580,express|passenger,NK→BSL,Reverse Mumbai corridor
+MMR,Manmad,3,main_through,500,express|passenger,BSL→ANG,Branch platform Pune corridor
+MMR,Manmad,4,main_through,500,express|passenger,ANG→BSL,Reverse Pune corridor
+MMR,Manmad,5,loop,420,passenger|freight,BSL→NK,Loop/overtake main corridor
+MMR,Manmad,6,bay,300,passenger,origin_only,Bay for originating trains
+NK,Nashik Road,1,main_through,540,express|passenger,MMR→KYN,Main line platform
+NK,Nashik Road,2,main_through,540,express|passenger,KYN→MMR,Reverse direction
+NK,Nashik Road,3,loop,400,passenger|freight,MMR→KYN,Loop for crossing
+KYN,Kalyan,1,main_through,600,express|passenger,NK→CSMT,Main line platform
+KYN,Kalyan,2,main_through,600,express|passenger,CSMT→NK,Reverse direction
+KYN,Kalyan,3,main_through,600,express|passenger,NK→CSMT,Second main through line
+KYN,Kalyan,4,loop,480,passenger|freight,NK→CSMT,Loop platform
+KYN,Kalyan,5,loop,480,passenger|freight,CSMT→NK,Reverse loop
+KYN,Kalyan,6,bay,320,passenger,origin_only,Bay for suburban originating
+CSMT,Mumbai CSMT,1,terminal,500,express|passenger,KYN→CSMT,Terminal platform
+CSMT,Mumbai CSMT,2,terminal,500,express|passenger,KYN→CSMT,Terminal platform
+CSMT,Mumbai CSMT,3,terminal,500,express|passenger,KYN→CSMT,Terminal platform
+CSMT,Mumbai CSMT,4,terminal,500,express|passenger,KYN→CSMT,Terminal platform
+CSMT,Mumbai CSMT,5,terminal,500,passenger,KYN→CSMT,Terminal platform
+CSMT,Mumbai CSMT,6,terminal,300,passenger,KYN→CSMT,Short bay terminal
+ANG,Ahmednagar,1,main_through,520,express|passenger,MMR→DD,Main line platform
+ANG,Ahmednagar,2,main_through,520,express|passenger,DD→MMR,Reverse direction
+ANG,Ahmednagar,3,loop,400,passenger,MMR→DD,Loop for crossing/overtake
+DD,Daund,1,main_through,520,express|passenger,ANG→PUNE,Main line platform – junction
+DD,Daund,2,main_through,520,express|passenger,PUNE→ANG,Reverse direction
+DD,Daund,3,loop,400,passenger|freight,ANG→PUNE,Loop platform
+PUNE,Pune Junction,1,terminal,600,express|passenger,DD→PUNE,Terminal platform
+PUNE,Pune Junction,2,terminal,600,express|passenger,DD→PUNE,Terminal platform
+PUNE,Pune Junction,3,terminal,580,express|passenger,DD→PUNE,Terminal platform
+PUNE,Pune Junction,4,terminal,500,passenger,DD→PUNE,Terminal platform
+PUNE,Pune Junction,5,bay,320,passenger,origin_only,Bay for originating locals

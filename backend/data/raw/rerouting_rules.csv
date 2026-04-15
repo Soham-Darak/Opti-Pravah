@@ -1,0 +1,18 @@
+rule_id,blocked_block_id,blocked_track_id,reroute_type,alternate_path_stations,alternate_track_ids,platform_sequence,switches_used,speed_reduction_pct,delay_added_min,applicable_train_types,notes
+RR_B1_MAIN,B1,T1_A,main_to_loop,NGP→WR,T1_C,NGP:3→WR:3,S_NGP_1|S_NGP_2,30,8,passenger|freight,Use loop track T1_C when main Up B1 is blocked
+RR_B1_DOWN,B1,T1_B,reverse_crossover,NGP←WR,T1_A,WR:1→NGP:1,S_WR_3,50,15,passenger,Emergency: use Up track T1_A in reverse (single-line ops) when Down B1 blocked
+RR_B2_MAIN,B2,T2_A,main_to_loop,WR→BD,T2_C,WR:3→BD:3,S_WR_1|S_WR_2,30,8,passenger|freight,Loop track T2_C for blocked B2 main Up
+RR_B3_MAIN,B3,T3_A,main_to_loop,BD→AK,T3_C,BD:3→AK:3,S_BD_1|S_BD_2,30,8,passenger|freight,Loop track for blocked B3 main Up
+RR_B4_MAIN,B4,T4_A,main_to_loop,AK→BSL,T4_C,AK:3→BSL:3,S_AK_1|S_AK_2,30,8,passenger|freight,Loop track for blocked B4 main Up
+RR_B5_MAIN,B5,T5_A,main_to_loop,BSL→MMR,T5_C,BSL:3→MMR:5,S_BSL_1|S_BSL_3,30,12,passenger|freight,Long block – use loop T5_C; arrives MMR platform 5
+RR_B5_MAIN_2,B5,T5_A,main_to_loop2,BSL→MMR,T5_D,BSL:4→MMR:5,S_BSL_2|S_BSL_4,30,12,passenger|freight,Alternate: use loop T5_D if T5_C also occupied
+RR_B5_DOWN,B5,T5_B,reverse_crossover,BSL←MMR,T5_A,MMR:1→BSL:1,S_BSL_5,50,20,passenger,Emergency reverse use of Up track when Down B5 blocked
+RR_B6_TO_PUNE,B6,T6_A,corridor_switch,MMR→ANG→DD→PUNE (skip Mumbai),T9_A|T10_A|T11_A,MMR:3→ANG:1→DD:1→PUNE:1,S_MMR_1,20,45,passenger,MAJOR REROUTE: divert Mumbai-bound via Pune branch when B6 (MMR→NK) is blocked – only works for trains not stopping in Mumbai
+RR_B6_LOOP,B6,T6_A,main_to_loop,MMR→NK,T6_C,MMR:5→NK:3,S_MMR_3|S_MMR_4,30,10,passenger,Minor reroute: use loop track T6_C for B6 when main blocked
+RR_B7_MAIN,B7,T7_A,main_to_loop,NK→KYN,T7_C,NK:3→KYN:4,S_NK_1|S_NK_2,30,8,passenger,Loop track T7_C for blocked B7 main Up
+RR_B8_MAIN,B8,T8_A,main_to_main2,KYN→CSMT,T8_C,KYN:3→CSMT:3,S_KYN_2,10,3,passenger,Shift to second main Up line T8_C – fastest reroute in suburban zone
+RR_B8_MAIN_2,B8,T8_A,main_to_loop,KYN→CSMT,T8_E,KYN:4→CSMT:5,S_KYN_1|S_KYN_3,40,12,passenger,Loop track T8_E when both mains blocked
+RR_B9_TO_MUMBAI,B9,T9_A,corridor_switch,ANG←MMR→NK→KYN→CSMT (skip Pune branch),T6_A|T7_A|T8_A,MMR:1→NK:1→KYN:1→CSMT:1,S_MMR_5,20,40,passenger,MAJOR REROUTE: divert Pune-branch train to Mumbai corridor when B9 blocked – only for trains not mandatorily stopping ANG/DD/PUNE
+RR_B9_LOOP,B9,T9_A,main_to_loop,MMR→ANG,T9_C,MMR:4→ANG:3,S_MMR_3|S_ANG_1,30,10,passenger,Loop track T9_C for blocked B9 main
+RR_B10_MAIN,B10,T10_A,main_to_loop,ANG→DD,T10_C,ANG:3→DD:3,S_ANG_1|S_ANG_2,30,8,passenger,Loop track for blocked B10 main Up
+RR_B11_MAIN,B11,T11_A,main_to_loop,DD→PUNE,T11_C,DD:3→PUNE:3,S_DD_1|S_DD_2,30,8,passenger,Loop track for blocked B11 main Up

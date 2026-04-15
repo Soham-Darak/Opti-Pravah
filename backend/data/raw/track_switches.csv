@@ -1,0 +1,35 @@
+switch_id,station_id,switch_location,from_track_id,to_track_id,switch_operation_time_sec,allows_rerouting,reroute_direction,priority,notes
+S_NGP_1,NGP,entry_WR_side,T1_A,T1_C,45,true,main_to_loop,low,Diverts outbound Up train to loop track at NGP WR-side throat
+S_NGP_2,NGP,exit_WR_side,T1_C,T1_A,45,true,loop_to_main,low,Returns loop train to main Up track before WR
+S_WR_1,WR,entry_NGP_side,T1_A,T2_C,45,true,incoming_to_loop,medium,Diverts arriving NGP train to loop before WR platforms
+S_WR_2,WR,exit_BD_side,T2_C,T2_A,45,true,loop_to_main,medium,Loop train rejoins main towards BD
+S_WR_3,WR,crossover_mid,T2_A,T2_B,60,true,up_to_down,high,Emergency crossover switch – allows Up train to use Down track (single-line fallback)
+S_BD_1,BD,entry_WR_side,T2_A,T3_C,45,true,incoming_to_loop,medium,Diverts WR→BD train to loop
+S_BD_2,BD,exit_AK_side,T3_C,T3_A,45,true,loop_to_main,medium,Loop rejoins main towards AK
+S_BD_3,BD,crossover_mid,T3_A,T3_B,60,true,up_to_down,high,Emergency crossover BD – bidirectional single-line fallback
+S_AK_1,AK,entry_BD_side,T3_A,T4_C,45,true,incoming_to_loop,medium,Diverts BD→AK train to loop
+S_AK_2,AK,exit_BSL_side,T4_C,T4_A,45,true,loop_to_main,medium,Loop rejoins main towards BSL
+S_AK_3,AK,crossover_mid,T4_A,T4_B,60,true,up_to_down,high,Emergency crossover AK
+S_BSL_1,BSL,entry_AK_side,T4_A,T5_C,45,true,incoming_to_loop,medium,Diverts AK→BSL to loop (yard entry)
+S_BSL_2,BSL,entry_AK_side_2,T4_C,T5_D,45,true,loop_to_loop2,low,Second loop entry at BSL yard
+S_BSL_3,BSL,exit_MMR_side,T5_C,T5_A,45,true,loop_to_main,medium,Loop rejoins main towards MMR
+S_BSL_4,BSL,exit_MMR_side_2,T5_D,T5_A,45,true,loop2_to_main,medium,Second loop rejoins main towards MMR
+S_BSL_5,BSL,crossover_mid,T5_A,T5_B,60,true,up_to_down,high,Emergency crossover BSL – critical junction
+S_MMR_1,MMR,branch_split_BSL_side,T5_A,T9_A,90,true,main_to_pune_branch,critical,KEY REROUTING SWITCH – diverts Mumbai-bound train to Pune corridor at MMR
+S_MMR_2,MMR,branch_split_BSL_side,T5_A,T6_A,45,true,main_to_mumbai,high,Continues on Mumbai corridor (normal path)
+S_MMR_3,MMR,loop_entry_MMR,T6_A,T6_C,45,true,main_to_loop,medium,Diverts NK-bound train to loop at MMR
+S_MMR_4,MMR,loop_exit_MMR,T6_C,T6_A,45,true,loop_to_main,medium,Loop rejoins main Up NK direction
+S_MMR_5,MMR,pune_to_mumbai_xover,T9_A,T6_A,90,true,pune_branch_to_mumbai,critical,KEY REROUTING SWITCH – sends Pune-branch train onto Mumbai corridor (cross-corridor reroute)
+S_NK_1,NK,entry_MMR_side,T6_A,T7_C,45,true,incoming_to_loop,medium,Diverts MMR→NK to loop
+S_NK_2,NK,exit_KYN_side,T7_C,T7_A,45,true,loop_to_main,medium,Loop rejoins main towards KYN
+S_NK_3,NK,crossover_mid,T7_A,T7_B,60,true,up_to_down,high,Emergency crossover NK
+S_KYN_1,KYN,entry_NK_side,T7_A,T8_E,45,true,main_to_loop,medium,Diverts NK→KYN to slow loop
+S_KYN_2,KYN,entry_NK_side_2,T7_A,T8_C,30,true,main1_to_main2,high,Diverts to second main Up line at KYN (busy suburban zone)
+S_KYN_3,KYN,exit_CSMT_side,T8_E,T8_A,45,true,loop_to_main,medium,Loop rejoins main 1 towards CSMT
+S_KYN_4,KYN,crossover_mid,T8_A,T8_B,60,true,up_to_down,high,Emergency crossover KYN
+S_ANG_1,ANG,entry_MMR_side,T9_A,T10_C,45,true,incoming_to_loop,medium,Diverts MMR→ANG to loop
+S_ANG_2,ANG,exit_DD_side,T10_C,T10_A,45,true,loop_to_main,medium,Loop rejoins main towards DD
+S_ANG_3,ANG,crossover_mid,T10_A,T10_B,60,true,up_to_down,high,Emergency crossover ANG
+S_DD_1,DD,entry_ANG_side,T10_A,T11_C,45,true,incoming_to_loop,medium,Diverts ANG→DD to loop
+S_DD_2,DD,exit_PUNE_side,T11_C,T11_A,45,true,loop_to_main,medium,Loop rejoins main towards PUNE
+S_DD_3,DD,crossover_mid,T11_A,T11_B,60,true,up_to_down,high,Emergency crossover DD

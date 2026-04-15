@@ -1,0 +1,12 @@
+block_id,from_station,to_station,capacity,headway_min
+B1,NGP,WR,2,5
+B2,WR,BD,2,5
+B3,BD,AK,2,6
+B4,AK,BSL,3,6
+B5,BSL,MMR,3,7
+B6,MMR,NK,2,6
+B7,NK,KYN,2,5
+B8,KYN,CSMT,4,4
+B9,MMR,ANG,2,6
+B10,ANG,DD,2,6
+B11,DD,PUNE,3,5

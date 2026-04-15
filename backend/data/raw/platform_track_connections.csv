@@ -1,0 +1,52 @@
+connection_id,station_id,platform_number,outbound_track_id,inbound_track_id,switch_type,switch_direction,can_crossover_to_platform,crossover_target_platform,crossover_track_id,notes
+C_NGP_1,NGP,1,T1_A,,main_entry,NGP→WR,true,3,T1_C,Platform 1 can divert to loop via switch S_NGP_1
+C_NGP_2,NGP,2,,T1_B,main_exit,WR→NGP,false,,, Incoming from WR only
+C_NGP_3,NGP,3,T1_C,T1_C,loop_bidirectional,both,true,1,T1_A,Loop connects back to main at WR end
+C_NGP_5,NGP,5,T1_A,,bay_origin,NGP→WR,true,1,T1_A,Bay feeds into main Up line
+C_WR_1,WR,1,T2_A,T1_A,main_through,NGP→BD,true,3,T2_C,Can divert outbound to loop
+C_WR_2,WR,2,,T2_B,main_through,BD→NGP,false,,,Reverse direction only
+C_WR_3,WR,3,T2_C,T1_C,loop_through,both,true,1,T2_A,Loop connects NGP-side loop to BD-side loop
+C_BD_1,BD,1,T3_A,T2_A,main_through,WR→AK,true,3,T3_C,Main through can divert to loop
+C_BD_2,BD,2,,T3_B,main_through,AK→WR,false,,,Reverse direction only
+C_BD_3,BD,3,T3_C,T2_C,loop_through,both,true,1,T3_A,Loop from WR side connects to AK side loop
+C_AK_1,AK,1,T4_A,T3_A,main_through,BD→BSL,true,3,T4_C,Main through can divert to loop
+C_AK_2,AK,2,,T4_B,main_through,BSL→BD,false,,,Reverse direction
+C_AK_3,AK,3,T4_C,T3_C,loop_through,both,true,1,T4_A,Loop connects BD loop to BSL loop
+C_AK_4,AK,4,T4_A,,bay_origin,AK→BSL,true,1,T4_A,Bay feeds main Up
+C_BSL_1,BSL,1,T5_A,T4_A,main_through,AK→MMR,true,3,T5_C,Main through; divert available to loop
+C_BSL_2,BSL,2,,T5_B,main_through,MMR→AK,false,,,Reverse direction
+C_BSL_3,BSL,3,T5_C,T4_C,loop_through,both,true,1,T5_A,Loop AK side to MMR side
+C_BSL_4,BSL,4,T5_D,T4_C,loop_through,both,true,1,T5_A,Second loop for parallel holding
+C_BSL_5,BSL,5,,,freight_bay,yard,false,,,Freight yard bay – no through exit
+C_BSL_6,BSL,6,,,freight_bay,yard,false,,,Freight yard bay 2
+C_MMR_1,MMR,1,T6_A,T5_A,main_through_mumbai,BSL→NK,true,5,T6_C,Main Mumbai corridor; can divert to loop platform 5
+C_MMR_2,MMR,2,,T6_B,main_through_mumbai,NK→BSL,false,,,Reverse Mumbai corridor
+C_MMR_3,MMR,3,T9_A,T5_A,branch_pune,BSL→ANG,true,4,T9_C,Pune branch departs from platform 3; fed from main inbound BSL side
+C_MMR_4,MMR,4,,T9_B,branch_pune,ANG→BSL,false,,,Pune branch reverse
+C_MMR_5,MMR,5,T6_C,T5_C,loop_mumbai,BSL→NK,true,1,T6_A,Loop platform connecting to main via crossover switch S_MMR_1
+C_MMR_6,MMR,6,T6_A,,bay_origin,MMR→NK,true,1,T6_A,Bay origin feeds main Up NK direction
+C_NK_1,NK,1,T7_A,T6_A,main_through,MMR→KYN,true,3,T7_C,Main through; can divert to loop
+C_NK_2,NK,2,,T7_B,main_through,KYN→MMR,false,,,Reverse direction
+C_NK_3,NK,3,T7_C,T6_C,loop_through,both,true,1,T7_A,Loop connects MMR loop to KYN loop
+C_KYN_1,KYN,1,T8_A,T7_A,main_through,NK→CSMT,true,3,T8_E,Main through Up line
+C_KYN_2,KYN,2,,T8_B,main_through,CSMT→NK,false,,,Reverse main
+C_KYN_3,KYN,3,T8_C,T7_A,main_through_2,NK→CSMT,true,4,T8_E,Second main Up line – parallel entry
+C_KYN_4,KYN,4,T8_E,T7_C,loop_through,both,true,1,T8_A,Loop / slow through line
+C_KYN_5,KYN,5,,T8_D,main_through,CSMT→NK,false,,,Reverse second main Down
+C_KYN_6,KYN,6,T8_A,,bay_origin,KYN→CSMT,true,1,T8_A,Bay origin feeds main Up
+C_CSMT_1,CSMT,1,,T8_A,terminal,KYN→CSMT,false,,,Terminal end – no outbound
+C_CSMT_2,CSMT,2,,T8_B,terminal,KYN→CSMT,false,,,Terminal end
+C_CSMT_3,CSMT,3,,T8_C,terminal,KYN→CSMT,false,,,Terminal end
+C_CSMT_4,CSMT,4,,T8_D,terminal,KYN→CSMT,false,,,Terminal end
+C_CSMT_5,CSMT,5,,T8_E,terminal,KYN→CSMT,false,,,Terminal end
+C_ANG_1,ANG,1,T10_A,T9_A,main_through,MMR→DD,true,3,T10_C,Main through can divert to loop
+C_ANG_2,ANG,2,,T10_B,main_through,DD→MMR,false,,,Reverse direction
+C_ANG_3,ANG,3,T10_C,T9_C,loop_through,both,true,1,T10_A,Loop connects MMR side to DD side
+C_DD_1,DD,1,T11_A,T10_A,main_through,ANG→PUNE,true,3,T11_C,Main through can divert to loop
+C_DD_2,DD,2,,T11_B,main_through,PUNE→ANG,false,,,Reverse direction
+C_DD_3,DD,3,T11_C,T10_C,loop_through,both,true,1,T11_A,Loop connects ANG loop to PUNE loop
+C_PUNE_1,PUNE,1,,T11_A,terminal,DD→PUNE,false,,,Terminal end
+C_PUNE_2,PUNE,2,,T11_B,terminal,DD→PUNE,false,,,Terminal end
+C_PUNE_3,PUNE,3,,T11_A,terminal,DD→PUNE,false,,,Terminal end
+C_PUNE_4,PUNE,4,,T11_B,terminal,DD→PUNE,false,,,Terminal end
+C_PUNE_5,PUNE,5,,T11_A,bay_origin,PUNE→DD,false,,,Bay – no inbound, only origin

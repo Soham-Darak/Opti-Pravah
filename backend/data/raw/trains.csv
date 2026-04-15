@@ -1,0 +1,8 @@
+train_id,train_name,source,destination,train_type,max_speed,priority
+T12139,Sewagram Express,NGP,CSMT,Superfast,110,3
+T12105,Vidarbha Express,NGP,CSMT,Superfast,105,3
+T12289,Nagpur Duronto,NGP,CSMT,Duronto,130,5
+T12135,Pune Express,NGP,PUNE,Superfast,105,3
+T11039,Maharashtra Express,NGP,PUNE,Mail,95,2
+T17014,Devagiri Express,NGP,PUNE,Express,100,2
+T90001,Freight Coal Line,BSL,KYN,Freight,75,1

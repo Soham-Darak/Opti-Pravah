@@ -1,0 +1,37 @@
+track_id,block_id,from_station,to_station,from_platform,to_platform,track_type,track_number,distance_km,max_speed_kmh,is_bidirectional,current_status,parallel_track_id,notes
+T1_A,B1,NGP,WR,1,1,main,1,75,110,false,active,T1_B,Main Up line NGP→WR (platform 1 both ends)
+T1_B,B1,WR,NGP,2,2,main,2,75,110,false,active,T1_A,Main Down line WR→NGP (platform 2 both ends)
+T1_C,B1,NGP,WR,3,3,loop,3,75,80,true,active,,Loop/goods line - can hold freight
+T2_A,B2,WR,BD,1,1,main,1,85,110,false,active,T2_B,Main Up line WR→BD
+T2_B,B2,BD,WR,2,2,main,2,85,110,false,active,T2_A,Main Down line BD→WR
+T2_C,B2,WR,BD,3,3,loop,3,85,80,true,active,,Loop line WR→BD can hold crossing train
+T3_A,B3,BD,AK,1,1,main,1,100,105,false,active,T3_B,Main Up line BD→AK
+T3_B,B3,AK,BD,2,2,main,2,100,105,false,active,T3_A,Main Down line AK→BD
+T3_C,B3,BD,AK,3,3,loop,3,100,80,true,active,,Loop line for freight/crossing
+T4_A,B4,AK,BSL,1,1,main,1,120,110,false,active,T4_B,Main Up line AK→BSL
+T4_B,B4,BSL,AK,2,2,main,2,120,110,false,active,T4_A,Main Down line BSL→AK
+T4_C,B4,AK,BSL,3,3,loop,3,120,80,true,active,,Loop for overtake/crossing
+T5_A,B5,BSL,MMR,1,1,main,1,190,120,false,active,T5_B,Main Up line BSL→MMR
+T5_B,B5,MMR,BSL,2,2,main,2,190,120,false,active,T5_A,Main Down line MMR→BSL
+T5_C,B5,BSL,MMR,3,3,loop,3,190,80,true,active,,Loop line BSL→MMR (long block - key holding track)
+T5_D,B5,BSL,MMR,4,4,loop,4,190,80,true,active,,Second loop line (BSL is major yard)
+T6_A,B6,MMR,NK,1,1,main,1,110,120,false,active,T6_B,Main Up line MMR→NK (Mumbai corridor)
+T6_B,B6,NK,MMR,2,2,main,2,110,120,false,active,T6_A,Main Down line NK→MMR
+T6_C,B6,MMR,NK,5,3,loop,3,110,80,true,active,,Loop line - departs from MMR platform 5
+T7_A,B7,NK,KYN,1,1,main,1,135,110,false,active,T7_B,Main Up line NK→KYN
+T7_B,B7,KYN,NK,2,2,main,2,135,110,false,active,T7_A,Main Down line KYN→NK
+T7_C,B7,NK,KYN,3,3,loop,3,135,80,true,active,,Loop line NK→KYN
+T8_A,B8,KYN,CSMT,1,1,main,1,54,90,false,active,T8_B,Main Up line KYN→CSMT (platform 1→1)
+T8_B,B8,CSMT,KYN,2,2,main,2,54,90,false,active,T8_A,Main Down line CSMT→KYN (platform 2→2)
+T8_C,B8,KYN,CSMT,3,3,main,3,54,90,false,active,T8_D,Second Up line (busy suburban zone)
+T8_D,B8,CSMT,KYN,4,4,main,4,54,90,false,active,T8_C,Second Down line
+T8_E,B8,KYN,CSMT,5,5,loop,5,54,70,true,active,,Slow loop for freight/shunting
+T9_A,B9,MMR,ANG,3,1,main,1,140,110,false,active,T9_B,Main Up line MMR→ANG (Pune branch) from MMR platform 3
+T9_B,B9,ANG,MMR,2,2,main,2,140,110,false,active,T9_A,Main Down line ANG→MMR
+T9_C,B9,MMR,ANG,4,3,loop,3,140,80,true,active,,Loop line Pune branch from MMR platform 4
+T10_A,B10,ANG,DD,1,1,main,1,75,100,false,active,T10_B,Main Up line ANG→DD
+T10_B,B10,DD,ANG,2,2,main,2,75,100,false,active,T10_A,Main Down line DD→ANG
+T10_C,B10,ANG,DD,3,3,loop,3,75,80,true,active,,Loop line ANG→DD
+T11_A,B11,DD,PUNE,1,1,main,1,75,100,false,active,T11_B,Main Up line DD→PUNE
+T11_B,B11,PUNE,DD,2,2,main,2,75,100,false,active,T11_A,Main Down line PUNE→DD
+T11_C,B11,DD,PUNE,3,3,loop,3,75,80,true,active,,Loop line DD→PUNE

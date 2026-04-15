@@ -1,0 +1,9 @@
+station,season,weather_type,delay_min,delay_max,probability
+NGP,summer,heat,2,10,0.3
+BSL,summer,heat,3,12,0.35
+MMR,monsoon,rain,5,40,0.5
+NK,monsoon,heavy_rain,10,50,0.6
+KYN,monsoon,coastal_rain,15,60,0.7
+CSMT,monsoon,flooding,20,90,0.4
+PUNE,monsoon,rain,5,35,0.5
+NGP,winter,fog,10,45,0.4
