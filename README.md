@@ -22,6 +22,9 @@ It tracks synthetic Indian Railway conditions over a topological graph spanning 
 Inside the root directory, you will find `opti-pravah_presentation.md`.
 This markdown document has been expertly curated in **Marp formatting** to be converted natively into a high-fidelity PowerPoint / Speaker Slide-deck. It breaks down the math behind the ML models and the execution limits of the Application graphically.
 
+For publication/report reuse, a paper-ready delay-metrics asset is available at:
+- `docs/research/delay_prediction_metrics.md` (includes figure + benchmarking template table)
+
 ---
 
 ## 🏗️ The Tech Stack

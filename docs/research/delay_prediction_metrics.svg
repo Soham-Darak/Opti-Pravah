@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Reported Delay Prediction Metrics</title>
+  <desc id="desc">Two-panel bar chart with R-squared 0.85 and error metrics MAE 3.2 min, RMSE 4.8 min.</desc>
+
+  <rect x="0" y="0" width="1200" height="700" fill="#ffffff"/>
+  <text x="600" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#0f172a">
+    Reported Delay Prediction Performance
+  </text>
+  <text x="600" y="84" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#334155">
+    Repository-reported evaluation metrics (not independently verified here)
+  </text>
+
+  <!-- Panel titles -->
+  <text x="290" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Goodness of Fit</text>
+  <text x="885" y="130" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#0f172a">Error Metrics</text>
+
+  <!-- Left panel axes -->
+  <line x1="120" y1="560" x2="460" y2="560" stroke="#1e293b" stroke-width="2"/>
+  <line x1="120" y1="560" x2="120" y2="200" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Left panel grid/ticks (0 to 1.0) -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155" stroke="#cbd5e1" stroke-width="1">
+    <line x1="120" y1="560" x2="460" y2="560"/>
+    <line x1="120" y1="488" x2="460" y2="488"/>
+    <line x1="120" y1="416" x2="460" y2="416"/>
+    <line x1="120" y1="344" x2="460" y2="344"/>
+    <line x1="120" y1="272" x2="460" y2="272"/>
+    <line x1="120" y1="200" x2="460" y2="200"/>
+
+    <text x="106" y="565" text-anchor="end">0.0</text>
+    <text x="106" y="493" text-anchor="end">0.2</text>
+    <text x="106" y="421" text-anchor="end">0.4</text>
+    <text x="106" y="349" text-anchor="end">0.6</text>
+    <text x="106" y="277" text-anchor="end">0.8</text>
+    <text x="106" y="205" text-anchor="end">1.0</text>
+  </g>
+
+  <!-- R2 bar: 0.85 -->
+  <rect x="220" y="254" width="140" height="306" fill="#2563eb"/>
+  <text x="290" y="246" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">0.85</text>
+  <text x="290" y="590" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#0f172a">R² Score</text>
+
+  <!-- Left axis titles -->
+  <text x="290" y="640" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#0f172a">Metric</text>
+  <text x="44" y="380" transform="rotate(-90 44 380)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#0f172a">R² value</text>
+
+  <!-- Right panel axes -->
+  <line x1="640" y1="560" x2="1130" y2="560" stroke="#1e293b" stroke-width="2"/>
+  <line x1="640" y1="560" x2="640" y2="200" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Right panel grid/ticks (0 to 6 min) -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#334155" stroke="#cbd5e1" stroke-width="1">
+    <line x1="640" y1="560" x2="1130" y2="560"/>
+    <line x1="640" y1="500" x2="1130" y2="500"/>
+    <line x1="640" y1="440" x2="1130" y2="440"/>
+    <line x1="640" y1="380" x2="1130" y2="380"/>
+    <line x1="640" y1="320" x2="1130" y2="320"/>
+    <line x1="640" y1="260" x2="1130" y2="260"/>
+    <line x1="640" y1="200" x2="1130" y2="200"/>
+
+    <text x="624" y="565" text-anchor="end">0</text>
+    <text x="624" y="505" text-anchor="end">1</text>
+    <text x="624" y="445" text-anchor="end">2</text>
+    <text x="624" y="385" text-anchor="end">3</text>
+    <text x="624" y="325" text-anchor="end">4</text>
+    <text x="624" y="265" text-anchor="end">5</text>
+    <text x="624" y="205" text-anchor="end">6</text>
+  </g>
+
+  <!-- MAE bar: 3.2 -->
+  <rect x="730" y="368" width="140" height="192" fill="#0ea5e9"/>
+  <text x="800" y="360" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0c4a6e">3.2</text>
+  <text x="800" y="590" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#0f172a">MAE</text>
+
+  <!-- RMSE bar: 4.8 -->
+  <rect x="900" y="272" width="140" height="288" fill="#f97316"/>
+  <text x="970" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#9a3412">4.8</text>
+  <text x="970" y="590" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#0f172a">RMSE</text>
+
+  <!-- Right axis titles -->
+  <text x="885" y="640" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#0f172a">Metric</text>
+  <text x="564" y="380" transform="rotate(-90 564 380)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#0f172a">Error (minutes)</text>
+
+  <!-- Caption inside figure -->
+  <text x="600" y="680" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#475569">
+    Figure: Reported metrics from repository context. Compare with other papers only under matched dataset/split/metric definitions.
+  </text>
+</svg>
